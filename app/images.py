@@ -5,7 +5,7 @@ import os
 load_dotenv()
 
 imagekit = ImageKit(
+    password=os.getenv("IMAGEKIT_PUBLIC_KEY"),
     private_key=os.getenv("IMAGEKIT_PRIVATE_KEY"),
-    public_key=os.getenv("IMAGEKIT_PUBLIC_KEY"),
-    url_endpoint=os.getenv("IMAGEKIT_URL"),
+    webhook_secret=os.getenv("IMAGEKIT_URL"),
 )
